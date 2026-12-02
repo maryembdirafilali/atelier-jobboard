@@ -1,0 +1,5 @@
+**/target/
+**/node_modules/
+**/.idea/
+**/__pycache__/
+*.py[cod]
